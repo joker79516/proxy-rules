@@ -1,18 +1,25 @@
 #!name=Jiao 统一规则模块
-#!desc=三端统一"黄金规则"的 Shadowrocket 模块：AI 走卢森堡、自家域名直连。配合上游订阅使用，更新不冲掉。
+#!desc=三端统一规则：OpenAI/Claude/Copilot 走卢森堡，Google/Bing/Microsoft 走美国节点分组，自家域名直连。
 #!author=Jiao
 #!icon=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Apple.png
 
-[Proxy Group]
-# 覆盖 AI 分组：把 3 个卢森堡节点直接加进选项并设为默认（LU卢森堡）
-# 不单独建分组了，直接引用订阅里的节点名
-AI = select,LU卢森堡,LU-01,LU-02,PROXY,香港节点,台湾节点,日本节点,新加坡节点,韩国节点,美国节点,policy-select-name=LU卢森堡
-
 [Rule]
-# 自家域名直连（最高优先级）
 DOMAIN-SUFFIX,hellomrjiao.eu.org,DIRECT
-
-# AI 域名显式补充（防远程规则集过期），走 AI 分组（请在 Shadowrocket 里把 AI 分组手动切到"卢森堡节点"）
-DOMAIN-SUFFIX,claude.ai,AI
-DOMAIN-SUFFIX,anthropic.com,AI
-DOMAIN-SUFFIX,copilot.microsoft.com,AI
+DOMAIN-SUFFIX,openai.com,LU-01
+DOMAIN-SUFFIX,chatgpt.com,LU-01
+DOMAIN-SUFFIX,oaistatic.com,LU-01
+DOMAIN-SUFFIX,oaiusercontent.com,LU-01
+DOMAIN-SUFFIX,claude.ai,LU-01
+DOMAIN-SUFFIX,anthropic.com,LU-01
+DOMAIN-SUFFIX,copilot.microsoft.com,LU-01
+DOMAIN-SUFFIX,google.com,美国节点
+DOMAIN-SUFFIX,googleapis.com,美国节点
+DOMAIN-SUFFIX,gemini.google.com,美国节点
+DOMAIN-SUFFIX,aistudio.google.com,美国节点
+DOMAIN-SUFFIX,ai.google.dev,美国节点
+DOMAIN-SUFFIX,bard.google.com,美国节点
+DOMAIN-SUFFIX,notebook.google,美国节点
+DOMAIN-SUFFIX,notebooklm.google.com,美国节点
+DOMAIN-SUFFIX,bing.com,美国节点
+DOMAIN-SUFFIX,microsoft.com,美国节点
+DOMAIN-SUFFIX,youtube.com,美国节点
