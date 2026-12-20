@@ -5,13 +5,13 @@
 
 [Rule]
 DOMAIN-SUFFIX,hellomrjiao.eu.org,DIRECT
-DOMAIN-SUFFIX,openai.com,LU-01
-DOMAIN-SUFFIX,chatgpt.com,LU-01
-DOMAIN-SUFFIX,oaistatic.com,LU-01
-DOMAIN-SUFFIX,oaiusercontent.com,LU-01
-DOMAIN-SUFFIX,claude.ai,LU-01
-DOMAIN-SUFFIX,anthropic.com,LU-01
-DOMAIN-SUFFIX,copilot.microsoft.com,LU-01
+DOMAIN-SUFFIX,openai.com,LU卢森堡
+DOMAIN-SUFFIX,chatgpt.com,LU卢森堡
+DOMAIN-SUFFIX,oaistatic.com,LU卢森堡
+DOMAIN-SUFFIX,oaiusercontent.com,LU卢森堡
+DOMAIN-SUFFIX,claude.ai,LU卢森堡
+DOMAIN-SUFFIX,anthropic.com,LU卢森堡
+DOMAIN-SUFFIX,copilot.microsoft.com,LU卢森堡
 DOMAIN-SUFFIX,google.com,美国节点
 DOMAIN-SUFFIX,googleapis.com,美国节点
 DOMAIN-SUFFIX,gemini.google.com,美国节点
