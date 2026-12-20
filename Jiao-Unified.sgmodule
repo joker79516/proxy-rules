@@ -1,0 +1,24 @@
+#!name=Jiao 统一规则模块
+#!desc=三端统一"黄金规则"的 Shadowrocket 模块：AI 走卢森堡、自家域名直连。配合上游订阅使用，更新不冲掉。
+#!author=Jiao
+#!icon=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Apple.png
+
+[Proxy Group]
+# 覆盖 AI 分组：把 3 个卢森堡节点直接加进选项并设为默认（LU卢森堡）
+# 不单独建分组了，直接引用订阅里的节点名
+AI = select,LU卢森堡,LU-01,LU-02,PROXY,香港节点,台湾节点,日本节点,新加坡节点,韩国节点,美国节点,policy-select-name=LU卢森堡
+
+[Rule]
+# 自家域名直连（最高优先级）
+DOMAIN-SUFFIX,hellomrjiao.eu.org,DIRECT
+
+# AI 域名显式补充（防远程规则集过期），走 AI 分组（请在 Shadowrocket 里把 AI 分组手动切到"卢森堡节点"）
+DOMAIN-SUFFIX,claude.ai,AI
+DOMAIN-SUFFIX,anthropic.com,AI
+DOMAIN-SUFFIX,copilot.microsoft.com,AI
+DOMAIN-SUFFIX,ai.google.dev,AI
+DOMAIN-SUFFIX,bard.google.com,AI
+DOMAIN-SUFFIX,notebook.google,AI
+DOMAIN-SUFFIX,notebooklm.google.com,AI
+DOMAIN-SUFFIX,notebooklm.google,AI
+DOMAIN-SUFFIX,gemini.google.com,AI
